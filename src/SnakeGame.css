@@ -1,0 +1,112 @@
+.game-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  padding: 24px;
+}
+
+.title {
+  color: #e2e8f0;
+  font-size: 2rem;
+  letter-spacing: 4px;
+  text-shadow: 0 0 20px #00ff88;
+}
+
+.score-board {
+  color: #a0aec0;
+  font-size: 1.1rem;
+}
+
+.score-board strong {
+  color: #00ff88;
+  font-size: 1.3rem;
+}
+
+.board {
+  display: grid;
+  background: #0d1117;
+  border: 2px solid #2d3748;
+  border-radius: 4px;
+  position: relative;
+  box-shadow: 0 0 30px rgba(0, 255, 136, 0.15);
+}
+
+.cell {
+  width: 24px;
+  height: 24px;
+  border: 1px solid #161b22;
+}
+
+.cell.head {
+  background: #00ff88;
+  border-radius: 4px;
+  box-shadow: 0 0 8px #00ff88;
+}
+
+.cell.snake {
+  background: #00cc6a;
+  border-radius: 2px;
+}
+
+.cell.food {
+  background: #ff4757;
+  border-radius: 50%;
+  box-shadow: 0 0 8px #ff4757;
+  animation: pulse 0.8s ease-in-out infinite alternate;
+}
+
+@keyframes pulse {
+  from { transform: scale(0.85); opacity: 0.8; }
+  to   { transform: scale(1.1);  opacity: 1;   }
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(13, 17, 23, 0.88);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  border-radius: 4px;
+}
+
+.overlay h2 {
+  color: #ff4757;
+  font-size: 2rem;
+  text-shadow: 0 0 16px #ff4757;
+}
+
+.overlay p {
+  color: #e2e8f0;
+  font-size: 1.1rem;
+}
+
+.restart-btn {
+  margin-top: 8px;
+  padding: 10px 32px;
+  background: #00ff88;
+  color: #0d1117;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.1s, box-shadow 0.1s;
+}
+
+.restart-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 16px #00ff88;
+}
+
+.restart-btn:active {
+  transform: scale(0.97);
+}
+
+.hint {
+  color: #4a5568;
+  font-size: 0.85rem;
+}
